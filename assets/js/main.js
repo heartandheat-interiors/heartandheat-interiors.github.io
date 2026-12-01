@@ -140,7 +140,7 @@
       failed: 'Ihre Anfrage konnte nicht gesendet werden. Ihre Eingaben sind erhalten. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt.',
       subject: 'Website-Anfrage · Heart & Heat Interiors'
     };
-    const fields = [...form.querySelectorAll('input, select, textarea')].filter(field => field.name !== '_gotcha');
+    const fields = [...form.querySelectorAll('label input, label select, label textarea')].filter(field => field.name !== '_gotcha');
     let sending = false;
 
     const fieldError = field => {
@@ -191,11 +191,17 @@
         first.focus();
         return;
       }
+      const data = new FormData(form);
+      if (!data.get('cf-turnstile-response')) {
+        status.textContent = lang === 'en'
+          ? 'Please complete the security check. If it does not load, email contact@heartandheat-interiors.com.'
+          : 'Bitte schließen Sie die Sicherheitsprüfung ab. Falls sie nicht lädt, schreiben Sie an contact@heartandheat-interiors.com.';
+        return;
+      }
       sending = true;
       setAvailable(false);
       status.textContent = copy.sending;
       form.setAttribute('aria-busy', 'true');
-      const data = new FormData(form);
       data.set('consent', form.querySelector('.checkbox > span').textContent);
       data.set('language', lang === 'en' ? 'English' : 'Deutsch');
       data.set('_subject', copy.subject);
@@ -213,6 +219,7 @@
         form.reset();
       } catch {
         status.textContent = copy.failed;
+        window.turnstile?.reset(form.querySelector('.cf-turnstile'));
       } finally {
         form.removeAttribute('aria-busy');
         sending = false;
