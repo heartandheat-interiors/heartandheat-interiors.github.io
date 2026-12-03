@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://heartandheat-interiors.com/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://heartandheat-interiors.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://heartandheat-interiors.com/en/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://heartandheat-interiors.com/en/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://heartandheat-interiors.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://heartandheat-interiors.com/en/"/>
@@ -63,5 +63,19 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://heartandheat-interiors.com/agb.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://heartandheat-interiors.com/en/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://heartandheat-interiors.com/agb.html"/>
+  </url>
+  <url>
+    <loc>https://heartandheat-interiors.com/love-room-planen/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://heartandheat-interiors.com/love-room-planen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heartandheat-interiors.com/en/private-love-room-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heartandheat-interiors.com/love-room-planen/"/>
+  </url>
+  <url>
+    <loc>https://heartandheat-interiors.com/en/private-love-room-design/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://heartandheat-interiors.com/love-room-planen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heartandheat-interiors.com/en/private-love-room-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heartandheat-interiors.com/love-room-planen/"/>
   </url>
 </urlset>
