@@ -9,8 +9,7 @@
   let sent = false;
   function channel() {
     const source = new URLSearchParams(location.search).get('utm_source')?.toLowerCase();
-    if (source === 'newsletter') return 'newsletter';
-    if (source === 'qr') return 'qr';
+    if (['instagram', 'facebook', 'pinterest', 'linkedin', 'tiktok', 'google', 'bing', 'newsletter', 'qr'].includes(source)) return source;
     if (!document.referrer) return 'direct';
     try {
       const url = new URL(document.referrer);
