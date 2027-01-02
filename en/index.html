@@ -34,6 +34,8 @@
 <script src="../assets/js/main.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Heart & Heat Interiors", "url": "https://heartandheat-interiors.com/en/", "email": "contact@heartandheat-interiors.com", "logo": "https://heartandheat-interiors.com/assets/img/logo.svg", "image": "https://heartandheat-interiors.com/assets/img/og-image.jpg", "description": "Sensual Interior Design: individuelle Love Rooms, Interior-Konzepte und ausgewählte Funktionsmöbel.", "address": {"@type": "PostalAddress", "postalCode": "4882", "addressLocality": "Oberwang", "addressCountry": "AT"}, "priceRange": "€€€€", "founder": {"@type": "Person", "name": "Vivienne Wintersteller", "jobTitle": "Founder & Creative Director"}}</script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<link rel="stylesheet" href="../assets/css/optional-views.css">
+<script src="../assets/js/optional-views.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -142,10 +144,14 @@
 </main>
 <footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><img src="../assets/img/logo.svg" class="brand-image" alt="Heart &amp; Heat Interiors" width="261.22" height="72.23"><p>Ignite Connection. Design Intimacy.</p></div>
 <div class="footer-links"><div><span>Navigation</span><a href="#leistungen">Services</a><a href="#ablauf">Process</a><a href="#about">About us</a><a class="shop-link" href="shop.html">Shop</a></div>
-<div><span>Legal</span><a href="legal-notice.html">Legal notice</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms and conditions</a></div>
+<div><span>Legal</span><a href="legal-notice.html">Legal notice</a><a href="privacy.html">Privacy policy</a><button id="view-settings" type="button" hidden>Analytics settings</button><a href="terms.html">Terms and conditions</a></div>
 <div><span>Contact</span><a href="#kontakt">Initial consultation</a></div>
 </div>
 </div>
 </footer>
+<aside id="optional-views" aria-label="Analytics settings" hidden>
+<p>May we count this homepage view? We collect daily totals by source category and country via OpenAI Sites and Cloudflare. No cookies or visitor IDs. Your choice applies to this tab and can be changed in the footer. <a href="privacy.html#views" target="_blank" rel="noopener noreferrer">Privacy</a></p>
+<div><button type="button" data-decline>Decline</button><button type="button" data-accept>Allow</button></div>
+</aside>
 </body>
 </html>
